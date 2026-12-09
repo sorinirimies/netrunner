@@ -32,6 +32,7 @@ pub fn spawn_speed_test(config: TestConfig) -> UnboundedReceiver<TestEvent> {
 
         runtime.block_on(async move {
             // Ensure a rustls crypto provider is installed for this runtime.
+            #[allow(deprecated)] // post-quantum provider needs aws-lc; ring stays on purpose
             let _ = rustls::crypto::ring::default_provider().install_default();
 
             let (core_tx, mut core_rx) = tokio::sync::mpsc::unbounded_channel::<TestEvent>();

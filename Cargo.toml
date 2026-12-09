@@ -13,7 +13,6 @@ edition = "2024"
 rust-version = "1.90"
 authors = ["Sorin Albu-Irimies <mihaiirimies@gmail.com>"]
 license = "MIT"
-homepage = "https://github.com/sorinirimies/netrunner"
 repository = "https://github.com/sorinirimies/netrunner"
 
 # ── Shared dependency versions ────────────────────────────────────────────────

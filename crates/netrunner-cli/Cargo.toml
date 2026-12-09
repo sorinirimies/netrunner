@@ -5,7 +5,6 @@ edition.workspace = true
 rust-version.workspace = true
 authors.workspace = true
 license.workspace = true
-homepage.workspace = true
 repository.workspace = true
 description = "A feature-rich Rust-based CLI to test and analyze your internet connection"
 readme = "README.md"

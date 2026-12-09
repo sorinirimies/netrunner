@@ -1666,6 +1666,7 @@ mod tests {
     #[test]
     fn test_region_determination() {
         // Install the ring crypto provider (reqwest needs a TLS backend even for unit tests)
+        #[allow(deprecated)] // post-quantum provider needs aws-lc; ring stays on purpose
         let _ = rustls::crypto::ring::default_provider().install_default();
         let config = TestConfig::default();
         let speed_test = SpeedTest::new(config).unwrap();

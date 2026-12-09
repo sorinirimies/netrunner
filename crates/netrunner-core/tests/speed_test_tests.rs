@@ -9,6 +9,7 @@ use netrunner_core::{
 use std::time::Duration;
 
 fn ensure_crypto_provider() {
+    #[allow(deprecated)] // post-quantum provider needs aws-lc; ring stays on purpose
     let _ = rustls::crypto::ring::default_provider().install_default();
 }
 

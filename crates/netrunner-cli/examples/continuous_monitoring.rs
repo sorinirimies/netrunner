@@ -111,6 +111,7 @@ impl MonitoringStats {
 
 #[tokio::main]
 async fn main() -> Result<(), Box<dyn std::error::Error>> {
+    #[allow(deprecated)] // post-quantum provider needs aws-lc; ring stays on purpose
     rustls::crypto::ring::default_provider()
         .install_default()
         .expect("Failed to install crypto provider");

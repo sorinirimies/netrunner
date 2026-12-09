@@ -5,7 +5,6 @@ edition.workspace = true
 rust-version.workspace = true
 authors.workspace = true
 license.workspace = true
-homepage.workspace = true
 repository.workspace = true
 description = "netrunner web dashboard — internet speed test streamed live to the browser (Topcoat SSR + server-sent events)"
 readme = "README.md"

@@ -9,6 +9,7 @@ fn main() {
     use netrunner_gui::SpeedApp;
 
     // Install a rustls crypto provider for the whole process.
+    #[allow(deprecated)] // post-quantum provider needs aws-lc; ring stays on purpose
     let _ = rustls::crypto::ring::default_provider().install_default();
 
     Application::new().run(|cx: &mut App| {

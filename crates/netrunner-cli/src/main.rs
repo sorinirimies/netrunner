@@ -16,6 +16,7 @@ use netrunner_core::{DetailLevel, HistoryStorage, NetworkDiagnosticsTool, SpeedT
 #[tokio::main]
 async fn main() -> Result<(), Box<dyn std::error::Error>> {
     // Install the ring crypto provider for rustls (lighter than aws-lc-rs)
+    #[allow(deprecated)] // post-quantum provider needs aws-lc; ring stays on purpose
     rustls::crypto::ring::default_provider()
         .install_default()
         .expect("Failed to install crypto provider");

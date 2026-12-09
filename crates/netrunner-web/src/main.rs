@@ -120,6 +120,7 @@ async fn run() -> Result<Sse<impl Stream<Item = Result<Event>> + use<>>> {
 
 #[tokio::main]
 async fn main() -> std::io::Result<()> {
+    #[allow(deprecated)] // post-quantum provider needs aws-lc; ring stays on purpose
     let _ = rustls::crypto::ring::default_provider().install_default();
     let port: u16 = std::env::var("PORT")
         .ok()
