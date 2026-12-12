@@ -4,7 +4,7 @@ A fast, cyberpunk-styled internet **speed test & network diagnostics** toolkit i
 
 [![crates.io](https://img.shields.io/crates/v/netrunner_cli?label=netrunner_cli)](https://crates.io/crates/netrunner_cli)
 [![core docs](https://img.shields.io/docsrs/netrunner-core?label=netrunner-core%20docs)](https://docs.rs/netrunner-core)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![License: GPL v3](https://img.shields.io/badge/license-GPL--3.0--or--later-blue.svg)](LICENSE)
 [![Audit](https://github.com/sorinirimies/netrunner/actions/workflows/security.yml/badge.svg)](https://github.com/sorinirimies/netrunner/actions/workflows/security.yml)
 [![Fuzz](https://github.com/sorinirimies/netrunner/actions/workflows/fuzz.yml/badge.svg)](https://github.com/sorinirimies/netrunner/actions/workflows/fuzz.yml)
 
@@ -219,4 +219,4 @@ just release 1.2.3    # gate → bump → tag → push → publish (via CI)
 
 ## License
 
-MIT © [Sorin Albu-Irimies](https://github.com/sorinirimies) — see [LICENSE](LICENSE).
+GPL-3.0-or-later — see [LICENSE](LICENSE).

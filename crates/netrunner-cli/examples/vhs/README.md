@@ -287,4 +287,4 @@ Want to add a new recording?
 
 ## 📄 License
 
-All VHS tapes are licensed under MIT, same as the main project.
+All VHS tapes are licensed under GPL-3.0-or-later, same as the main project.

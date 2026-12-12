@@ -460,4 +460,4 @@ fi
 
 ## 📄 License
 
-All examples are licensed under MIT, same as the main project.
+All examples are licensed under GPL-3.0-or-later, same as the main project.
