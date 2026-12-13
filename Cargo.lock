@@ -7692,16 +7692,27 @@ dependencies = [
 ]
 
 [[package]]
-name = "tui-file-explorer"
-version = "4.0.10"
+name = "tui-dialogs"
+version = "0.1.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "54022a51672b249356d9af27d496d51edecc6d45be2a6f297e531b92a029a5e5"
+checksum = "e02e3914495480d2c52653c7d404b738382bbd2ac59eb5d06a3a7214fdf1928a"
+dependencies = [
+ "ratatui",
+ "unicode-width 0.2.3",
+]
+
+[[package]]
+name = "tui-file-explorer"
+version = "4.0.14"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "59d10d42f6e60884b510e53a0052904382f0e486b5464a8e2c81dbb412bef103"
 dependencies = [
  "crossterm",
  "libc",
  "ratatui",
+ "tui-dialogs",
  "tui-nuances",
- "windows-sys 0.61.2",
+ "windows-sys 0.101.0",
 ]
 
 [[package]]
