@@ -7698,9 +7698,9 @@ dependencies = [
 
 [[package]]
 name = "tui-file-explorer"
-version = "4.0.19"
+version = "4.0.21"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "30da94ab4f8a9db57e321826ba89fc6917c602dd6048b2b4f5de7f501a74c2b9"
+checksum = "f6866fa37420fed579b777f8c6ea6a278d0dad6fc80baa6ff9babc7f0bdffd2c"
 dependencies = [
  "crossterm",
  "libc",
@@ -7731,19 +7731,20 @@ dependencies = [
 
 [[package]]
 name = "tui-rating"
-version = "0.4.7"
+version = "0.4.8"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "5878e336f393ba3a7a302ff260db627ff4d744833c23c1338eca65e7836a1eab"
+checksum = "783c23a24b9d804b4e6a7b90612a941b7fdc41fd417158a631e0cb071e473a9c"
 dependencies = [
  "ratatui",
+ "smallvec",
  "tui-nuances",
 ]
 
 [[package]]
 name = "tui-slider"
-version = "0.4.10"
+version = "0.4.11"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "66425298af4a304944a4e0d3f3f339896b3ab43fad6a54cb6bf363891588c046"
+checksum = "c4a382ae0c99e336e6f3e34370557576a679b31a3a5873ceb269d679d71dcb60"
 dependencies = [
  "ratatui",
  "tui-nuances",
