@@ -4,6 +4,61 @@ All notable changes to this project are documented here. It is generated from
 [Conventional Commits](https://www.conventionalcommits.org) by
 [git-cliff](https://git-cliff.org) — do not edit it by hand.
 
+## [2.0.9](https://github.com/sorinirimies/netrunner/compare/v2.0.8...v2.0.9) — 2026-12-18
+
+### 🐛 Bug fixes
+
+- **security:** Resolve nightly audit/deny findings (lettre, rusqlite, tokio, chrono ignore) ([`5494360`](https://github.com/sorinirimies/netrunner/commit/5494360cf4a02eca6eb5a400afca70f198c31072))
+
+### 📦 Dependencies
+
+- Nightly cargo update 2026-12-18 ([`7d818d9`](https://github.com/sorinirimies/netrunner/commit/7d818d961fd434e5c63c3fd1b09ec4013b56561f))
+- Nightly cargo update 2026-12-17 ([`9d1a15b`](https://github.com/sorinirimies/netrunner/commit/9d1a15b62034d55f458d8fdb265572be4830b986))
+- Nightly cargo update 2026-12-16 ([`edd54cc`](https://github.com/sorinirimies/netrunner/commit/edd54cc55e77dbb122cfc548488adb174a9f601c))
+- Nightly cargo update 2026-12-15 ([`d353965`](https://github.com/sorinirimies/netrunner/commit/d353965d58460fa19a330ca3d7d84a6bcc54113b))
+- Nightly cargo update 2026-12-14 ([`0aee91f`](https://github.com/sorinirimies/netrunner/commit/0aee91f7cddb1dabc758a1b72dc3aa03f9db6125))
+- Nightly cargo update 2026-12-13 ([`2fb6d3a`](https://github.com/sorinirimies/netrunner/commit/2fb6d3a3de227066f8abdb6787588650e6ce6a66))
+- Nightly cargo update 2026-12-12 ([`764198b`](https://github.com/sorinirimies/netrunner/commit/764198bf6ee86f88f6adccecf377cd71423e117c))
+- Nightly cargo update 2026-12-11 ([`48f7c6f`](https://github.com/sorinirimies/netrunner/commit/48f7c6ff13522ea12434969bd4b726cb184956d9))
+- Nightly cargo update 2026-12-10 ([`a315f4f`](https://github.com/sorinirimies/netrunner/commit/a315f4fcfd3632779eebe4a3bbab3f3e84fac340))
+- Nightly cargo update 2026-12-03 ([`74029df`](https://github.com/sorinirimies/netrunner/commit/74029df018562758166e5b346106102170714097))
+- Nightly cargo update 2026-12-01 ([`ce4056a`](https://github.com/sorinirimies/netrunner/commit/ce4056acb894c885810008ce29bd6e495a939ebd))
+- Nightly cargo update 2026-11-30 ([`7e550ae`](https://github.com/sorinirimies/netrunner/commit/7e550ae16b6414908942332d14d28997eecc8c3c))
+- Nightly cargo update 2026-11-29 ([`d46cbc4`](https://github.com/sorinirimies/netrunner/commit/d46cbc4f38cc0ace41c743b235ac2df7d1803507))
+- Nightly cargo update 2026-11-28 ([`f1962fa`](https://github.com/sorinirimies/netrunner/commit/f1962fa68f8050ef1b9d0a1b5751df283096187d))
+- Nightly cargo update 2026-11-27 ([`2cd9c98`](https://github.com/sorinirimies/netrunner/commit/2cd9c985a2c4ad22480cc653ed2a5f431993ccb6))
+- Nightly cargo update 2026-11-26 ([`0c58cd1`](https://github.com/sorinirimies/netrunner/commit/0c58cd1f9b1fe0c1ec7a781e96cc6ed1008dc536))
+- Nightly cargo update 2026-11-24 ([`5a13546`](https://github.com/sorinirimies/netrunner/commit/5a13546ea4657c180180ec7b121e28daf558f853))
+- Nightly cargo update 2026-11-24 ([`8a27b68`](https://github.com/sorinirimies/netrunner/commit/8a27b685bdf0dbb2be5670846963a10d9e2ea992))
+- Update cookie/url/rustix for RUSTSEC-2026-0594, -0592, -0486 ([`f4bd229`](https://github.com/sorinirimies/netrunner/commit/f4bd2290479c392a83e428399e06cfc2142773d6))
+- Nightly cargo update 2026-11-18 ([`346a8a5`](https://github.com/sorinirimies/netrunner/commit/346a8a51feaa35e6216f179b189a7bb6023886ef))
+- Nightly cargo update 2026-11-17 ([`9782aa7`](https://github.com/sorinirimies/netrunner/commit/9782aa75f144a4bd77b11c1ac329f9e332642ab1))
+- Nightly cargo update 2026-11-16 ([`3058439`](https://github.com/sorinirimies/netrunner/commit/30584396b34bb1d0a1c1f25a8bec9232c5546a87))
+- Nightly cargo update 2026-11-14 ([`d04252f`](https://github.com/sorinirimies/netrunner/commit/d04252fd393e462c4187c674c1085e0b4b68648b))
+- Nightly cargo update 2026-11-13 ([`cf567d1`](https://github.com/sorinirimies/netrunner/commit/cf567d18fbf4667f3aae7f21afa2493ac7c83a1a))
+- Nightly cargo update 2026-11-12 ([`934aabd`](https://github.com/sorinirimies/netrunner/commit/934aabd3d205eefd6707200850df0280efc8435c))
+- Nightly cargo update 2026-11-11 ([`86b1b31`](https://github.com/sorinirimies/netrunner/commit/86b1b315055fca362c732c74194ad5be64d0bf1e))
+- Nightly cargo update 2026-11-10 ([`9dd10f9`](https://github.com/sorinirimies/netrunner/commit/9dd10f9e24753bf567273d17e6c631365d9b6260))
+- Nightly cargo update 2026-11-09 ([`ebdf9c1`](https://github.com/sorinirimies/netrunner/commit/ebdf9c19e4679f1d7fbb93b26bd23980b76a13da))
+- Nightly cargo update 2026-11-07 ([`c1742fc`](https://github.com/sorinirimies/netrunner/commit/c1742fce9f00ec8f08a5f1e9596ad9fa4928253b))
+
+### 🔄 CI and release
+
+- Fix workflow parity tests for the Codeberg mirror; deps: serde_json 1.0.157 ([`f14cd31`](https://github.com/sorinirimies/netrunner/commit/f14cd3111de2b3a08c051a1a793a54c4902770a2))
+- Skip the Git LFS pre-push check when mirroring to Codeberg ([`b179be4`](https://github.com/sorinirimies/netrunner/commit/b179be46f8821387eb8a4d39f4c1534d249f6044))
+- Mirror the default branch and tags to Codeberg ([`d2f1bee`](https://github.com/sorinirimies/netrunner/commit/d2f1bee63f5e8f1cd15599c7abcb6c60e2a9ebed))
+- Run macOS nightly in macos.yml, not on every push ([`039388b`](https://github.com/sorinirimies/netrunner/commit/039388bf4d5a7f5868639d48ccf01542a7b2c447))
+- Move the nightly failure notice into scripts/ci/notify_failure.nu ([`c089f30`](https://github.com/sorinirimies/netrunner/commit/c089f301c810ea5dbd9bdcf2235187949bcbd6f8))
+- Open an issue when the nightly fails; fix header comment ([`34ef7a4`](https://github.com/sorinirimies/netrunner/commit/34ef7a46b841d77007d8f0d7a80db6a43c85a5bb))
+- Bump softprops/action-gh-release from 2 to 3 (#4) ([`28afc20`](https://github.com/sorinirimies/netrunner/commit/28afc209541ac8052af0f95630f92644174325c2))
+- **gitea:** Check the MSRV on Gitea too, with the same command as GitHub ([`af79c41`](https://github.com/sorinirimies/netrunner/commit/af79c41edf691674592b3727a68a064d12f298b0))
+- **release:** Each install line in the release notes says which binary it is (GUI, TUI, web) ([`4089a5e`](https://github.com/sorinirimies/netrunner/commit/4089a5eeb8affe127477779177277d2cf5f7c840))
+
+### 🔧 Chores
+
+- **license:** Back to MIT OR Apache-2.0 ([`05b216a`](https://github.com/sorinirimies/netrunner/commit/05b216ae7c4e471f3e2af752a0c404b88f35fda6))
+- **license:** Relicense to GPL-3.0-or-later ([`5cdbc19`](https://github.com/sorinirimies/netrunner/commit/5cdbc198234fbb8bddc9b052e42fe5f0d8e14da3))
+
 ## [2.0.8](https://github.com/sorinirimies/netrunner/compare/v2.0.7...v2.0.8) — 2026-11-06
 
 ### 🔄 CI and release
