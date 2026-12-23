@@ -564,7 +564,7 @@ dependencies = [
  "num-traits",
  "pastey",
  "rayon",
- "thiserror 2.0.21",
+ "thiserror 2.0.23",
  "v_frame",
  "y4m",
 ]
@@ -1078,7 +1078,7 @@ version = "0.3.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "0fa961b519f0b462e3a3b4a34b64d119eeaca1d59af726fe450bbba07a9fc0a1"
 dependencies = [
- "thiserror 2.0.21",
+ "thiserror 2.0.23",
 ]
 
 [[package]]
@@ -1180,7 +1180,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "7f7cac61f94c3dde1a995a8819fa609572d309118648f02d166c21ed1bdfd977"
 dependencies = [
  "nix 0.32.0",
- "thiserror 2.0.21",
+ "thiserror 2.0.23",
 ]
 
 [[package]]
@@ -2749,7 +2749,7 @@ dependencies = [
  "stacksafe",
  "strum 0.27.2",
  "taffy",
- "thiserror 2.0.21",
+ "thiserror 2.0.23",
  "usvg",
  "uuid",
  "waker-fn",
@@ -3550,7 +3550,7 @@ dependencies = [
  "jni-sys",
  "log",
  "simd_cesu8",
- "thiserror 2.0.21",
+ "thiserror 2.0.23",
  "windows-link 0.100.0",
 ]
 
@@ -3615,7 +3615,7 @@ checksum = "72f14c90e40a6133f4805b83542a7ed7364f56070b447f56e7f4e90297122209"
 dependencies = [
  "hashbrown 0.17.2",
  "portable-atomic",
- "thiserror 2.0.21",
+ "thiserror 2.0.23",
 ]
 
 [[package]]
@@ -4085,7 +4085,7 @@ dependencies = [
  "rustc-hash 1.1.0",
  "spirv",
  "strum 0.26.3",
- "thiserror 2.0.21",
+ "thiserror 2.0.23",
  "unicode-ident",
 ]
 
@@ -5087,9 +5087,9 @@ dependencies = [
 
 [[package]]
 name = "pxfm"
-version = "0.2.2"
+version = "0.2.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "9d5207175643fe365c695fd1305b42d6092df342c55a9e9468fed7f65b6ad54f"
+checksum = "ea015e6c901a4b227b5ac92585b059d1720fe90df351638af4557da4823a5aca"
 
 [[package]]
 name = "qoi"
@@ -5129,7 +5129,7 @@ dependencies = [
  "rustc-hash 2.1.5",
  "rustls",
  "socket2",
- "thiserror 2.0.21",
+ "thiserror 2.0.23",
  "tokio",
  "tracing",
  "web-time",
@@ -5151,7 +5151,7 @@ dependencies = [
  "rustls",
  "rustls-pki-types",
  "slab",
- "thiserror 2.0.21",
+ "thiserror 2.0.23",
  "tinyvec",
  "tracing",
  "web-time",
@@ -5321,7 +5321,7 @@ dependencies = [
  "palette",
  "serde",
  "strum 0.28.0",
- "thiserror 2.0.21",
+ "thiserror 2.0.23",
  "unicode-segmentation",
  "unicode-truncate",
  "unicode-width 0.2.3",
@@ -5420,7 +5420,7 @@ dependencies = [
  "rand 0.9.5",
  "rand_chacha 0.9.0",
  "simd_helpers",
- "thiserror 2.0.21",
+ "thiserror 2.0.23",
  "v_frame",
  "wasm-bindgen",
 ]
@@ -5537,7 +5537,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "60dc65c0ff1a7ae1294b0c67b9f14baf70b644404010370171787bfac1038fc0"
 dependencies = [
  "libredox",
- "thiserror 2.0.21",
+ "thiserror 2.0.23",
 ]
 
 [[package]]
@@ -6871,11 +6871,11 @@ dependencies = [
 
 [[package]]
 name = "thiserror"
-version = "2.0.21"
+version = "2.0.23"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "09e52cb86a36cede5cb101bf8908837b3e4c6e5e59fe7fd85c23fb56200d189e"
+checksum = "9db61b622b9f55b89547fe01fd3aa62b9a706d134861ddb1756ee1ddab6749e2"
 dependencies = [
- "thiserror-impl 2.0.21",
+ "thiserror-impl 2.0.23",
 ]
 
 [[package]]
@@ -6891,9 +6891,9 @@ dependencies = [
 
 [[package]]
 name = "thiserror-impl"
-version = "2.0.21"
+version = "2.0.23"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "fe5197923287db20a58125f0bc85c062f7f2c892de97b18c356f9efb14b28524"
+checksum = "647b465dac7ed29b9fc76840e98499e8923b0a8f4c559590c8a5aead4a78422b"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -7226,7 +7226,7 @@ dependencies = [
  "memchr",
  "serde",
  "sha2 0.11.3",
- "thiserror 2.0.21",
+ "thiserror 2.0.23",
  "tokio",
  "toml 1.2.3+spec-1.1.0",
  "topcoat-core",
@@ -7261,7 +7261,7 @@ dependencies = [
  "http",
  "pin-project-lite",
  "siphasher",
- "thiserror 2.0.21",
+ "thiserror 2.0.23",
  "tokio",
 ]
 
@@ -7374,7 +7374,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "93bc296044ec4945461a93c3eb42cf887ef0e64e31b5f0942b7cf20a621eb2cf"
 dependencies = [
  "lettre",
- "thiserror 2.0.21",
+ "thiserror 2.0.23",
  "time",
  "topcoat-core",
  "topcoat-router",
@@ -7495,7 +7495,7 @@ dependencies = [
  "base64 0.22.1",
  "getrandom 0.4.3",
  "sha2 0.11.3",
- "thiserror 2.0.21",
+ "thiserror 2.0.23",
  "tokio",
  "topcoat-cookie",
  "topcoat-core",
@@ -7774,7 +7774,7 @@ dependencies = [
  "log",
  "rand 0.9.5",
  "sha1",
- "thiserror 2.0.21",
+ "thiserror 2.0.23",
 ]
 
 [[package]]
@@ -7992,9 +7992,9 @@ checksum = "3a3b425286980a367278453f3b6d28cdcb134b574e5a35824a6ff5eebad50bb6"
 
 [[package]]
 name = "uuid"
-version = "1.29.3"
+version = "1.30.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "3c14b15dffa2f4bd712103e857140aa04a4f2ff6e955c77d7eb8e53ee02a3b64"
+checksum = "22fba122fa19a06b197404c06a270ca3f71336b6be37e3caacbb1f8060bd844b"
 dependencies = [
  "getrandom 0.4.3",
  "js-sys",
@@ -8484,7 +8484,7 @@ checksum = "3a4df73e95feddb9ec1a7e9c2ca6323b8c97d5eeeff78d28f1eccdf19c882b24"
 dependencies = [
  "parking_lot",
  "rayon",
- "thiserror 2.0.21",
+ "thiserror 2.0.23",
  "windows 0.61.3",
  "windows-future",
 ]
